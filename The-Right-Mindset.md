@@ -1,3 +1,5 @@
+## Growth Mindset v Fixed Mindset
+
 Video: Khan Academy.
 
 Thoughts: Failure is just another word for learning. When did it become a bad thing, instead of just a thing? You can learn anything. Nobody's born smart, we all start at 0. Learning language is incredibly hard, but we don't remember that we devoted about 5 years of our life to getting things right. More, really. But humanity has been building on it's knowledge base for a while, at this point we've got to work really hard to get to the useful point of learning something hard enough to get paid for it.
