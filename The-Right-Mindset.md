@@ -31,11 +31,7 @@ Overall:
 I think that this is creating a situation where you're either/or. It can't be solid/static. And I doubt that it's 100% all of either mindset.
 
 Videos and Sources:
-
-[Khan Academy](https://www.khanacademy.org/youcanlearnanything)
-
-[Carol Dweck's TED talk](https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve)
-
-[Carol Dweck's TED talk](http://ed.ted.com/on/UA77FlTc)
-
-[Carol Dweck Revisiting the Growth Mindset](http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html)
+*[Khan Academy](https://www.khanacademy.org/youcanlearnanything)
+*[Carol Dweck's TED talk](https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve)
+*[Carol Dweck's TED talk](http://ed.ted.com/on/UA77FlTc)
+*[Carol Dweck Revisiting the Growth Mindset](http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html)
