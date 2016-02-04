@@ -27,4 +27,3 @@ Videos and Sources:
 * [Carol Dweck Revisiting the Growth Mindset](http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html)  
 * [Thomas Edison's Quote](http://www.brainyquote.com/quotes/quotes/t/thomasaed132683.html)  
 * [Harvard Business Review on Growth Mindset and Companies](https://hbr.org/2014/11/how-companies-can-profit-from-a-growth-mindset)  
-* 
