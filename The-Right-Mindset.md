@@ -1,37 +1,30 @@
 ## Growth Mindset v Fixed Mindset
 
-Video: Khan Academy.
+I've been interested in the Growth Mindset for several years now. A friend of mine who teaches elementary school told me about it, and how it was the newest educational push. I got pretty excited about it - the more I read, the more it really seemed that this was going to make a difference in a lot of kids' lives.
 
-Thoughts: Failure is just another word for learning. When did it become a bad thing, instead of just a thing? You can learn anything. Nobody's born smart, we all start at 0. Learning language is incredibly hard, but we don't remember that we devoted about 5 years of our life to getting things right. More, really. But humanity has been building on it's knowledge base for a while, at this point we've got to work really hard to get to the useful point of learning something hard enough to get paid for it.
+Even though my time at the Iron Yard has just begun, I see how the Growth Mindset is critical for working through the program. The amount of information that I've already received is staggering - I've worked up two websites that are more-or-less functional in two days. They aren't the prettiest, but they can get the job done. Maintaining this pace, especially when we get to the really tricky concepts, is going to be an exercise in judgement, pacing, and knowing when to ask for help. Having a Growth Mindset for this journey is going to be critical as the material increases in difficulty and the try-fail rate blossoms.
 
-The more beautiful concepts in the universe are built on basic ideas that anyone can understand.
+The Growth mindset is characterized by a relentless curiosity. Everything is seen as a challenge to be unlocked, a level to be explored. Failure only means that we just learned a new way to not do something. Thomas Edison remarked that he discovered 2000 ways not to make a lightbulb, but he only needed to find one way to make it work. This persistence on a problem is the largest and most obvious difference between Growth and Fixed.
 
-Video: Growth Mindsets and motivation
+The Fixed mindset believes, whether consciously or subconsciously, that intelligence is innate - you're born with it, but there is very limited hope of dramatically increasing intelligence or other material talents. There are two categories here: people that have been told that they're smart all their lives, and the people that believe that they're unintelligent. When presented with a problem, they react remarkably similar: it's hard, so I can't do it. Their label starts to define them, and it becomes a piece of who they are. 
 
-Thoughts: Hi Carol. You're great. 
+There are a lot of resources out there to help foster the Growth Mindset. It's finding its way into classrooms and businesses all around the country. I've dealt with both of these mindsets in the past. I ran into the Fixed Mindset in my Microbiology class in undergrad. Our main lab project was a Bacterial Identification test. Halfway through the semester, everyone in lab was handed a tube of bacteria, and told to figure out what bacteria resided within. We'd spent the first part of the semester learning all of the various tests that we would need. Everything was in the toolkit, but there wasn't a roadmap for the project. We were on our own. I stalled out very hard. I didn't know were to start, got lost early on, and got extremely lucky at the end, with a very easy to identify bacteria. If it had needed several more tests, then I would have been completely out of luck, and would have done poorly on the assignment. 
 
-Why people succeed and how to cultivate that mindset. Praise for process, not 'smart/talented'. Growth mindset means that their intelligence can be developed. Two videos at 1:15. Prob w fixed mindset: Get the label, and then don't want to lose it. It starts to become a weak point. Pulls the responsibility away. Fixed = joyless childhood. Woah now. Focusing on effort/practice is better for the real world. Enjoy themselves more. Majority of 'You're so smart' kids took the easier test. 'Effort praised kids' worked harder, wanted to practice. This video is starting to feel a bit pedantic and is creating a bit of a false dichotomy. Attitude about effort. Joy is trying something for the first time. The relevant question is "Are you having fun?" Woof...not sure about this.
+Conversely, I try to do all car repairs myself on my car. When the water pump went out on a friends car a few months ago, I spent the weekend figuring out what went wrong, and fixing it. I went in knowing that although I had never done anything like that before, the tools and resources were all set up to allow me to succeed. Several hitches appeared in the repair plan and they were researched and fixed accordingly. At no point did I think that I was incapable, and it's inspired me on to greater repair projects. I now almost look forward to a car breaking, so that I can learn something else about the engine and how it works.
 
-Video: Carol's TED talk
+A few notes on the videos below. The Khan video's best line: 
 
-Thoughts:
+`The more beautiful concepts in the universe are built on basic ideas that anyone can understand.`
 
-The power of yet. 'Not yet' begs the question about success. Yes, you'll be successful, but not yet. Understood that abilities could be developed. Have I dropped in and out of growth/fixed mindset? Growth mindset does engage deeply. Process, learn, and correct. Focus on raising kids on 'now' instead of 'yet'. Fixed usually comes with a need for constant validation. 
-Things to do:
-Praise Wisely. The process. Effort, strategy, focus, perseverance, progress.
-Changed mindsets: 
-Everytime you push out, you get new neuronal connections, and you get 'smarter'. Using this as a praise/motivation mechanism is like hacking a backdoor into smart kids.
-Chronic underperformer kids:
-They've done poorly for so long. Fixed mindset - I'm not smart. 
-How hard is this to do? How can you implement it? It can't be so easy as just starting to tell kids to work hard. Can it?
-Does this feel like white savior?
+I like this quote for a lot of reasons. It really does an excellent job of summarizing the Growth Mindset. Get those basic ideas! 
 
-Overall:
 
-I think that this is creating a situation where you're either/or. It can't be solid/static. And I doubt that it's 100% all of either mindset.
 
 Videos and Sources:  
 * [Khan Academy](https://www.khanacademy.org/youcanlearnanything)  
 * [Carol Dweck's TED talk](https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve)  
 * [Carol Dweck's TED talk](http://ed.ted.com/on/UA77FlTc)  
-* [Carol Dweck Revisiting the Growth Mindset](http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html)
+* [Carol Dweck Revisiting the Growth Mindset](http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html)  
+* [Thomas Edison's Quote](http://www.brainyquote.com/quotes/quotes/t/thomasaed132683.html)  
+* [Harvard Business Review on Growth Mindset and Companies](https://hbr.org/2014/11/how-companies-can-profit-from-a-growth-mindset)  
+* 
