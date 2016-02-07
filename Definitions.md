@@ -17,7 +17,7 @@ the main enchilada, the whole `document`, that which wraps all the others... exc
 
 A generic page division that should only be used if no other, more semantic choice is appropriate. [2]
 
-* _parents_: anything that accepts [Flow Content](1), which is a lot of things.
+* _parents_: anything that accepts [Flow Content][1], which is a lot of things.
 * _content_: any [Flow Contant][1], palpable content. This includes pretty much everything. It's very broad, which explains both how useful it is and how other choices should be used when appropriate.
 * _display_: `block`, `inline-block`, `inline`. Since it is so broad a element, it can be configured any which way.
 
