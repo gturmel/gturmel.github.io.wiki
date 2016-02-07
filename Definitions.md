@@ -59,6 +59,6 @@ This is the jimmy-jams, and where the magic of the web happens. This is where al
 
 ###### Footnotes
 
-[1. Flow Content](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Content_categories#Flow_content)  
+[1. Flow Content](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Content_categories#Flow_content)
 
 [2. Div](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
